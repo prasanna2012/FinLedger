@@ -1,0 +1,6 @@
+{
+  "name": "FinLedger — Smart Loan Management",
+  "description": "Mobile-first loan management and automated financial calculation system with dynamic installment schedules, Excel import/export, PDF statements, and payment tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
