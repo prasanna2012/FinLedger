@@ -21,7 +21,8 @@ import {
   generatePortfolioReportPdf,
 } from './src/server/pdfService.ts';
 
-const PORT = 3000;
+
+const PORT = Number(process.env.PORT) || 3000;
 const app = express();
 
 // 100% Stateless Server — NO SQLite, NO local database, NO filesystem data writes.
@@ -295,7 +296,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`FinLedger stateless Google Drive server running at http://0.0.0.0:${PORT}`);
+    console.log(`FinLedger stateless Google Drive server running at http://localhost:3000:${PORT}`);
   });
 }
 
